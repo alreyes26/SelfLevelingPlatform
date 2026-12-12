@@ -1,3 +1,3 @@
 # Self Leveling Platform
 
-A wireless motion controller built around the ESP32-WROOM-32U and MPU6050 IMU. The system is designed to capture real-time hand movements, estimate orientation, and transmit pitch and roll measurements over Wi-Fi using UDP for controlling an airplane simulator.
+An ESP32 and MPU6050 self-leveling platform. Two servos tilt a plate to keep it flat as the base moves.
